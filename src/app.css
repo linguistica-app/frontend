@@ -1,0 +1,37 @@
+:root {
+	--color-background: #f5f5ef;
+	--color-primary: #af4b2f;
+	--color-gray: #edf0e7;
+
+	--color-secondary-text: #70736b;
+
+	--font-header: 'Instrument Serif', serif;
+	--font-main: 'Google Sans Flex', sans-serif;
+
+	--environment: 'mobile';
+
+	interpolate-size: allow-keywords;
+}
+
+@media (min-width: 1024px) {
+	:root {
+		--environment: 'desktop';
+	}
+}
+
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: var(--font-main);
+}
+
+html,
+body,
+#app {
+	margin: 0;
+	height: 100%;
+	width: 100%;
+
+	background: var(--color-background);
+}
